@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+title: "Multilayer Molecular Mirroring: A Theoretical Framework for Recursive Molecular Correspondence, Asymmetry, and Dynamic Transformation"
+message: "If you use this work, please cite it using these metadata."
+type: article
+authors:
+    - family-names: Pangan
+    given-names: Angelica
+    orcid: https://orcid.org/0009-0007-2793-5008
+    affiliation: Earth Angel Ventures
+    email: earthangelventuresph@gmail.com
+version: 1.0
+date-released: 2026-10-20
+license: CC-BY-4.0
+identifiers:
+    - type: other
+    value: EAV-MMM-001-M01
+    description: Manuscript ID
+keywords:
+    - multilayer molecular mirroring
+    - MMM
+    - molecular correspondence
+    - stereochemistry
+    - state-transition model
+    - reaction network
+    - chirality
+    - chemical kinetics
+repository-code: https://github.com/earthangelventuresph/multilayer-molecular-mirroring-mmm
+abstract: "A testable state-transition framework for molecular correspondence. Hypothesis and experimental protocol only. No empirical data have been collected."
